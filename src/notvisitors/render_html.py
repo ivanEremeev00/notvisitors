@@ -238,7 +238,8 @@ def _people(r: dict[str, Any]) -> str:
     return (
         f"<section><h2>People</h2><p>{plural(p['visitors'], 'visitor')} viewed {plural(p['page_views'], 'page')}. A visitor counts as a person after "
         "loading a page and at least one of its files with a browser version that exists and is not years old, and never asking for anything a scanner asks for. "
-        "A good headless browser still passes, so read this as an upper bound.</p>"
+        "A good headless browser passes, while an outdated desktop browser does not. "
+        "Read this as an estimate that can miss in both directions.</p>"
         f'<div class="cols">{table}{_pages("Pages people viewed", p["top_pages"], "Views")}</div></section>'
     )
 

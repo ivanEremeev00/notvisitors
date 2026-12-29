@@ -10,6 +10,8 @@ It reads the log your web server already writes. No script on your pages, no clo
 
 ![Terminal dashboard on the demo log](docs/terminal.svg)
 
+[Walk through the demo](https://tgharbor.fyi/research/notvisitors-demo/) ([in Russian](https://tgharbor.fyi/ru/research/notvisitors-demo/)) or [open its HTML report](https://tgharbor.fyi/research/notvisitors-demo/report.html), which has no JavaScript.
+
 ## Why it exists
 
 In 2.6 days, 309 addresses called my MCP server (one server, two hostnames). 229 of them were bots.
@@ -22,9 +24,9 @@ In 2.6 days, 309 addresses called my MCP server (one server, two hostnames). 229
 
 Of the 79 that did not say, 31 made three or more calls and came back on another day. That is not a count of users: someone who tried the server for one afternoon would be among the other 48, and one address can be a whole office. The log cannot settle it, but it does rule out 229.
 
-The nine busiest probers made 44% of all calls. On the same site ClaudeBot read 141 of the 143 pages in the sitemap. It took the Markdown version 141 times and the HTML version 548 times.
+The nine busiest probers made 44% of all calls. On the same site ClaudeBot read 141 of the 143 pages in the sitemap. It took the Markdown version 141 times and the HTML version 548 times. An average HTML page there costs an AI agent about 10,000 tokens, and the Markdown version about 2,000, estimated from size.
 
-A second site had a different surprise: one address used the names of 23 different bots, among them GPTBot, ClaudeBot and Googlebot.
+A second site, tgharbor.fyi, had a different surprise. Over 43.5 days one address used the names of 23 different bots, among them GPTBot, ClaudeBot and Googlebot, and 65.5% of requests came from scanners at 208 addresses.
 
 ## Use it
 
