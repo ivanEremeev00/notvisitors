@@ -1,0 +1,30 @@
+{
+ "anthropic": [
+  "2001:db8:10::/48",
+  "2001:db8:18::/48"
+ ],
+ "openai-gptbot": [
+  "2001:db8:11::/48"
+ ],
+ "perplexity-bot": [
+  "2001:db8:13::/48"
+ ],
+ "ccbot": [
+  "2001:db8:14::/48"
+ ],
+ "openai-searchbot": [
+  "2001:db8:16::/48"
+ ],
+ "openai-chatgpt-user": [
+  "2001:db8:17::/48"
+ ],
+ "perplexity-user": [
+  "2001:db8:19::/48"
+ ],
+ "googlebot": [
+  "2001:db8:20::/48"
+ ],
+ "bingbot": [
+  "2001:db8:21::/48"
+ ]
+}

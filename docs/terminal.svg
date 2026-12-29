@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="916" height="1244" viewBox="0 0 916 1244">
+<rect width="100%" height="100%" rx="12" fill="#171513"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#f2eee6" xml:space="preserve">
+<text x="24.0" y="36" textLength="8.4" fill="#a39b8f">$</text>
+<text x="40.9" y="36" textLength="151.7">notvisitors --demo</text>
+<text x="24.0" y="76" textLength="92.7" font-weight="700">notvisitors</text>
+<text x="133.6" y="76" textLength="539.5" fill="#a39b8f">demo.example · 2026-12-21 to 2026-12-29, 9 days · 2,019 requests</text>
+<text x="24.0" y="116" textLength="817.7" font-weight="700">109 addresses called your MCP server. 76 of them are bots. 30 did not say what they are, and 4 of</text>
+<text x="24.0" y="136" textLength="261.3" font-weight="700">those came back on another day.</text>
+<text x="24.0" y="176" textLength="143.3" font-weight="700">Who is in the log</text>
+<text x="184.2" y="176" textLength="278.2" fill="#a39b8f">requests, share, unique addresses</text>
+<text x="40.9" y="196" textLength="50.6">People</text>
+<text x="234.8" y="196" textLength="92.7" fill="#a68af9">██████████▎</text>
+<text x="496.1" y="196" textLength="25.3">359</text>
+<text x="538.2" y="196" textLength="42.1">17.8%</text>
+<text x="639.4" y="196" textLength="16.9">41</text>
+<text x="40.9" y="216" textLength="109.6">Live AI reads</text>
+<text x="234.8" y="216" textLength="25.3" fill="#2fb5a1">██▎</text>
+<text x="504.5" y="216" textLength="16.9">79</text>
+<text x="546.7" y="216" textLength="33.7">3.9%</text>
+<text x="639.4" y="216" textLength="16.9">21</text>
+<text x="40.9" y="236" textLength="92.7">AI crawlers</text>
+<text x="234.8" y="236" textLength="67.4" fill="#2fb5a1">███████▏</text>
+<text x="496.1" y="236" textLength="25.3">250</text>
+<text x="538.2" y="236" textLength="42.1">12.4%</text>
+<text x="639.4" y="236" textLength="16.9">26</text>
+<text x="40.9" y="256" textLength="118.0">Search engines</text>
+<text x="234.8" y="256" textLength="16.9" fill="#8c8478">██</text>
+<text x="504.5" y="256" textLength="16.9">69</text>
+<text x="546.7" y="256" textLength="33.7">3.4%</text>
+<text x="647.8" y="256" textLength="8.4">9</text>
+<text x="40.9" y="276" textLength="92.7">MCP probers</text>
+<text x="234.8" y="276" textLength="202.3" fill="#dd8a3a">████████████████████████</text>
+<text x="496.1" y="276" textLength="25.3">837</text>
+<text x="538.2" y="276" textLength="42.1">41.5%</text>
+<text x="639.4" y="276" textLength="16.9">76</text>
+<text x="40.9" y="296" textLength="92.7">MCP callers</text>
+<text x="234.8" y="296" textLength="33.7" fill="#dd8a3a">███▉</text>
+<text x="496.1" y="296" textLength="25.3">135</text>
+<text x="546.7" y="296" textLength="33.7">6.7%</text>
+<text x="639.4" y="296" textLength="16.9">32</text>
+<text x="40.9" y="316" textLength="109.6">Link previews</text>
+<text x="234.8" y="316" textLength="8.4" fill="#8c8478">▌</text>
+<text x="504.5" y="316" textLength="16.9">16</text>
+<text x="546.7" y="316" textLength="33.7">0.8%</text>
+<text x="639.4" y="316" textLength="16.9">16</text>
+<text x="40.9" y="336" textLength="185.5">Other bots and scripts</text>
+<text x="234.8" y="336" textLength="50.6" fill="#8c8478">█████▋</text>
+<text x="496.1" y="336" textLength="25.3">196</text>
+<text x="546.7" y="336" textLength="33.7">9.7%</text>
+<text x="647.8" y="336" textLength="8.4">5</text>
+<text x="40.9" y="356" textLength="168.6">Browser, unconfirmed</text>
+<text x="234.8" y="356" textLength="8.4" fill="#8c8478">▌</text>
+<text x="504.5" y="356" textLength="16.9">18</text>
+<text x="546.7" y="356" textLength="33.7">0.9%</text>
+<text x="639.4" y="356" textLength="16.9">18</text>
+<text x="40.9" y="376" textLength="75.9">Impostors</text>
+<text x="234.8" y="376" textLength="8.4" fill="#e0786c">▌</text>
+<text x="504.5" y="376" textLength="16.9">18</text>
+<text x="546.7" y="376" textLength="33.7">0.9%</text>
+<text x="647.8" y="376" textLength="8.4">2</text>
+<text x="40.9" y="396" textLength="67.4">Scanners</text>
+<text x="234.8" y="396" textLength="16.9" fill="#e0786c">█▎</text>
+<text x="504.5" y="396" textLength="16.9">42</text>
+<text x="546.7" y="396" textLength="33.7">2.1%</text>
+<text x="647.8" y="396" textLength="8.4">6</text>
+<text x="24.0" y="436" textLength="143.3" font-weight="700">Your MCP endpoint</text>
+<text x="184.2" y="436" textLength="236.0" fill="#a39b8f">992 calls from 109 addresses</text>
+<text x="40.9" y="456" textLength="185.5">Probers, by User-Agent</text>
+<text x="310.6" y="456" textLength="101.2">76 addresses</text>
+<text x="453.9" y="456" textLength="75.9">837 calls</text>
+<text x="546.7" y="456" textLength="143.3" fill="#a39b8f">39 different ones</text>
+<text x="40.9" y="476" textLength="134.9">Known AI clients</text>
+<text x="319.1" y="476" textLength="92.7">3 addresses</text>
+<text x="462.4" y="476" textLength="67.4">60 calls</text>
+<text x="546.7" y="476" textLength="303.5" fill="#a39b8f">Claude, ChatGPT, Cursor and the like</text>
+<text x="40.9" y="496" textLength="92.7">Did not say</text>
+<text x="310.6" y="496" textLength="101.2">30 addresses</text>
+<text x="462.4" y="496" textLength="67.4">95 calls</text>
+<text x="546.7" y="496" textLength="328.8" fill="#a39b8f">12 called once, 4 came back another day</text>
+<text x="40.9" y="516" textLength="817.7" fill="#a39b8f">Busiest probers: SentinelOracle 180, mcpbeat 162, contextdogbot 81, alalanet-prober 63, Glama 54,</text>
+<text x="40.9" y="536" textLength="151.7" fill="#a39b8f">protogrid-probe 27</text>
+<text x="24.0" y="576" textLength="236.0" font-weight="700">AI agents and search engines</text>
+<text x="276.9" y="576" textLength="362.5" fill="#a39b8f">requests, different pages, share of sitemap</text>
+<text x="40.9" y="596" textLength="75.9">ClaudeBot</text>
+<text x="234.8" y="596" textLength="67.4" fill="#2fb5a1">training</text>
+<text x="352.8" y="596" textLength="16.9">86</text>
+<text x="411.8" y="596" textLength="75.9">41 100.0%</text>
+<text x="504.5" y="596" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="605.7" y="596" textLength="236.0" fill="#a39b8f">.md 59 llms.txt 4 manifest 1</text>
+<text x="40.9" y="616" textLength="50.6">GPTBot</text>
+<text x="234.8" y="616" textLength="67.4" fill="#2fb5a1">training</text>
+<text x="352.8" y="616" textLength="16.9">63</text>
+<text x="411.8" y="616" textLength="16.9">40</text>
+<text x="445.5" y="616" textLength="42.1">97.6%</text>
+<text x="504.5" y="616" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="40.9" y="636" textLength="75.9">Googlebot</text>
+<text x="234.8" y="636" textLength="50.6" fill="#8c8478">search</text>
+<text x="352.8" y="636" textLength="16.9">47</text>
+<text x="411.8" y="636" textLength="16.9">33</text>
+<text x="445.5" y="636" textLength="42.1">80.5%</text>
+<text x="504.5" y="636" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="40.9" y="656" textLength="151.7">meta-externalagent</text>
+<text x="234.8" y="656" textLength="67.4" fill="#2fb5a1">training</text>
+<text x="352.8" y="656" textLength="16.9">38</text>
+<text x="411.8" y="656" textLength="16.9">37</text>
+<text x="445.5" y="656" textLength="42.1">90.2%</text>
+<text x="504.5" y="656" textLength="210.8" fill="#8c8478">vendor publishes no check</text>
+<text x="40.9" y="676" textLength="92.7">Claude Code</text>
+<text x="234.8" y="676" textLength="33.7" fill="#2fb5a1">live</text>
+<text x="352.8" y="676" textLength="16.9">29</text>
+<text x="420.2" y="676" textLength="8.4">3</text>
+<text x="453.9" y="676" textLength="33.7">7.3%</text>
+<text x="504.5" y="676" textLength="236.0" fill="#8c8478">runs on the asker&#x27;s computer</text>
+<text x="757.4" y="676" textLength="42.1" fill="#a39b8f">.md 9</text>
+<text x="40.9" y="696" textLength="101.2">ChatGPT-User</text>
+<text x="234.8" y="696" textLength="33.7" fill="#2fb5a1">live</text>
+<text x="352.8" y="696" textLength="16.9">27</text>
+<text x="420.2" y="696" textLength="8.4">6</text>
+<text x="445.5" y="696" textLength="42.1">14.6%</text>
+<text x="504.5" y="696" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="40.9" y="716" textLength="109.6">OAI-SearchBot</text>
+<text x="234.8" y="716" textLength="50.6" fill="#2fb5a1">search</text>
+<text x="352.8" y="716" textLength="16.9">24</text>
+<text x="411.8" y="716" textLength="16.9">18</text>
+<text x="445.5" y="716" textLength="42.1">43.9%</text>
+<text x="504.5" y="716" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="605.7" y="716" textLength="177.0" fill="#a39b8f">llms.txt 4 manifest 1</text>
+<text x="40.9" y="736" textLength="109.6">PerplexityBot</text>
+<text x="234.8" y="736" textLength="50.6" fill="#2fb5a1">search</text>
+<text x="352.8" y="736" textLength="16.9">17</text>
+<text x="411.8" y="736" textLength="16.9">16</text>
+<text x="445.5" y="736" textLength="42.1">39.0%</text>
+<text x="504.5" y="736" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="40.9" y="756" textLength="92.7">Claude-User</text>
+<text x="234.8" y="756" textLength="33.7" fill="#2fb5a1">live</text>
+<text x="352.8" y="756" textLength="16.9">15</text>
+<text x="420.2" y="756" textLength="8.4">6</text>
+<text x="445.5" y="756" textLength="42.1">14.6%</text>
+<text x="504.5" y="756" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="40.9" y="776" textLength="59.0">bingbot</text>
+<text x="234.8" y="776" textLength="50.6" fill="#8c8478">search</text>
+<text x="352.8" y="776" textLength="16.9">15</text>
+<text x="411.8" y="776" textLength="16.9">14</text>
+<text x="445.5" y="776" textLength="42.1">34.1%</text>
+<text x="504.5" y="776" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="40.9" y="796" textLength="42.1">CCBot</text>
+<text x="234.8" y="796" textLength="67.4" fill="#2fb5a1">training</text>
+<text x="352.8" y="796" textLength="16.9">13</text>
+<text x="411.8" y="796" textLength="16.9">12</text>
+<text x="445.5" y="796" textLength="42.1">29.3%</text>
+<text x="504.5" y="796" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="40.9" y="816" textLength="75.9">Amazonbot</text>
+<text x="234.8" y="816" textLength="67.4" fill="#2fb5a1">training</text>
+<text x="361.2" y="816" textLength="8.4">9</text>
+<text x="420.2" y="816" textLength="8.4">8</text>
+<text x="445.5" y="816" textLength="42.1">19.5%</text>
+<text x="504.5" y="816" textLength="168.6" fill="#8c8478">? needs --verify-dns</text>
+<text x="40.9" y="836" textLength="126.4">Perplexity-User</text>
+<text x="234.8" y="836" textLength="33.7" fill="#2fb5a1">live</text>
+<text x="361.2" y="836" textLength="8.4">8</text>
+<text x="420.2" y="836" textLength="8.4">5</text>
+<text x="445.5" y="836" textLength="42.1">12.2%</text>
+<text x="504.5" y="836" textLength="84.3" fill="#8cc27f">✓ verified</text>
+<text x="40.9" y="856" textLength="75.9">YandexBot</text>
+<text x="234.8" y="856" textLength="50.6" fill="#8c8478">search</text>
+<text x="361.2" y="856" textLength="8.4">7</text>
+<text x="420.2" y="856" textLength="8.4">6</text>
+<text x="445.5" y="856" textLength="42.1">14.6%</text>
+<text x="504.5" y="856" textLength="168.6" fill="#8c8478">? needs --verify-dns</text>
+<text x="40.9" y="876" textLength="800.9" fill="#a39b8f">Opened by assistants during a chat: /docs/quickstart/ (17), /docs/claude/ (11), /pricing/ (11),</text>
+<text x="40.9" y="896" textLength="143.3" fill="#a39b8f">/docs/errors/ (7)</text>
+<text x="24.0" y="936" textLength="75.9" font-weight="700">Impostors</text>
+<text x="116.7" y="936" textLength="505.8" fill="#a39b8f">used a bot&#x27;s name without being it; one address used 5 names</text>
+<text x="40.9" y="956" textLength="33.7" fill="#e0786c">fake</text>
+<text x="83.0" y="956" textLength="75.9">Googlebot</text>
+<text x="344.3" y="956" textLength="84.3">6 requests</text>
+<text x="470.8" y="956" textLength="92.7">2 addresses</text>
+<text x="40.9" y="976" textLength="33.7" fill="#e0786c">fake</text>
+<text x="83.0" y="976" textLength="42.1">CCBot</text>
+<text x="344.3" y="976" textLength="84.3">3 requests</text>
+<text x="470.8" y="976" textLength="75.9">1 address</text>
+<text x="40.9" y="996" textLength="33.7" fill="#e0786c">fake</text>
+<text x="83.0" y="996" textLength="75.9">ClaudeBot</text>
+<text x="344.3" y="996" textLength="84.3">3 requests</text>
+<text x="470.8" y="996" textLength="75.9">1 address</text>
+<text x="40.9" y="1016" textLength="33.7" fill="#e0786c">fake</text>
+<text x="83.0" y="1016" textLength="50.6">GPTBot</text>
+<text x="344.3" y="1016" textLength="84.3">3 requests</text>
+<text x="470.8" y="1016" textLength="75.9">1 address</text>
+<text x="40.9" y="1036" textLength="33.7" fill="#e0786c">fake</text>
+<text x="83.0" y="1036" textLength="109.6">PerplexityBot</text>
+<text x="344.3" y="1036" textLength="84.3">3 requests</text>
+<text x="470.8" y="1036" textLength="75.9">1 address</text>
+<text x="24.0" y="1076" textLength="50.6" font-weight="700">People</text>
+<text x="91.4" y="1076" textLength="227.6" fill="#a39b8f">41 visitors, 118 page views</text>
+<text x="40.9" y="1096" textLength="84.3">Sent by AI</text>
+<text x="175.7" y="1096" textLength="278.2">ChatGPT 9, Perplexity 2, Claude 2</text>
+<text x="40.9" y="1116" textLength="118.0">Sent by search</text>
+<text x="175.7" y="1116" textLength="134.9">Bing 5, Google 5</text>
+<text x="40.9" y="1136" textLength="118.0">Sent by social</text>
+<text x="175.7" y="1136" textLength="278.2">GitHub 4, Hacker News 3, Reddit 3</text>
+<text x="24.0" y="1176" textLength="185.5" font-weight="700">What the bots cost you</text>
+<text x="40.9" y="1196" textLength="531.1">5.5 MB of 14.9 MB (37%) went to bots, about 4.3M tokens of text</text>
+<text x="40.9" y="1216" textLength="851.4">AI agents read 224 pages as HTML and 68 as Markdown; Markdown everywhere would save about 1.8M tokens</text>
+</g></svg>

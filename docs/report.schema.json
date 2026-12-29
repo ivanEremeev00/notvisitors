@@ -1,0 +1,938 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "notvisitors report",
+ "type": "object",
+ "required": [
+  "agents",
+  "bandwidth",
+  "categories",
+  "checks",
+  "formats",
+  "generated_at",
+  "headline",
+  "input",
+  "live_ai",
+  "mcp",
+  "notes",
+  "people",
+  "scanners",
+  "schema_version",
+  "site",
+  "sitemap",
+  "timeline",
+  "tool",
+  "totals",
+  "window"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "const": 1
+  },
+  "tool": {
+   "type": "object",
+   "required": [
+    "name",
+    "version"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "name": {
+     "type": "string"
+    },
+    "version": {
+     "type": "string"
+    }
+   }
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "site": {
+   "type": "string"
+  },
+  "window": {
+   "type": "object",
+   "required": [
+    "days",
+    "end",
+    "start"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "start": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "end": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "days": {
+     "type": "number"
+    }
+   }
+  },
+  "input": {
+   "type": "object",
+   "required": [
+    "demo",
+    "excluded",
+    "files",
+    "filtered",
+    "lines",
+    "log_formats",
+    "unreadable_lines"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "files": {
+     "type": "integer"
+    },
+    "lines": {
+     "type": "integer"
+    },
+    "unreadable_lines": {
+     "type": "integer"
+    },
+    "log_formats": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "integer"
+     }
+    },
+    "demo": {
+     "type": "boolean"
+    },
+    "excluded": {
+     "type": "integer"
+    },
+    "filtered": {
+     "type": "integer"
+    }
+   }
+  },
+  "totals": {
+   "type": "object",
+   "required": [
+    "bytes",
+    "people",
+    "requests",
+    "unique_ips"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "requests": {
+     "type": "integer"
+    },
+    "unique_ips": {
+     "type": "integer"
+    },
+    "people": {
+     "type": "integer"
+    },
+    "bytes": {
+     "type": "integer"
+    }
+   }
+  },
+  "categories": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "about",
+     "bytes",
+     "est_tokens",
+     "id",
+     "label",
+     "requests",
+     "share_pct",
+     "unique_ips"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "about": {
+      "type": "string"
+     },
+     "requests": {
+      "type": "integer"
+     },
+     "unique_ips": {
+      "type": "integer"
+     },
+     "share_pct": {
+      "type": "number"
+     },
+     "bytes": {
+      "type": "integer"
+     },
+     "est_tokens": {
+      "type": "integer"
+     }
+    }
+   }
+  },
+  "agents": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "asked_for_markdown",
+     "bytes",
+     "category",
+     "check",
+     "est_tokens",
+     "last_seen",
+     "listed",
+     "mcp_calls",
+     "name",
+     "note",
+     "operator",
+     "pages",
+     "purpose",
+     "reads",
+     "requests",
+     "sitemap_covered",
+     "sitemap_pct",
+     "top_pages",
+     "unique_ips",
+     "url"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "category": {
+      "type": "string"
+     },
+     "operator": {
+      "type": "string"
+     },
+     "purpose": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     },
+     "listed": {
+      "type": "boolean"
+     },
+     "requests": {
+      "type": "integer"
+     },
+     "unique_ips": {
+      "type": "integer"
+     },
+     "pages": {
+      "type": "integer"
+     },
+     "bytes": {
+      "type": "integer"
+     },
+     "est_tokens": {
+      "type": "integer"
+     },
+     "last_seen": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "check": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "integer"
+      }
+     },
+     "reads": {
+      "type": "object",
+      "required": [
+       "html",
+       "llms_txt",
+       "manifest",
+       "markdown",
+       "robots_txt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "html": {
+        "type": "integer"
+       },
+       "markdown": {
+        "type": "integer"
+       },
+       "llms_txt": {
+        "type": "integer"
+       },
+       "manifest": {
+        "type": "integer"
+       },
+       "robots_txt": {
+        "type": "integer"
+       }
+      }
+     },
+     "asked_for_markdown": {
+      "type": "integer"
+     },
+     "mcp_calls": {
+      "type": "integer"
+     },
+     "sitemap_covered": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "sitemap_pct": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "top_pages": {
+      "type": "array"
+     }
+    }
+   }
+  },
+  "live_ai": {
+   "type": "object",
+   "required": [
+    "by_agent",
+    "last_7_days",
+    "page_reads",
+    "top_pages",
+    "unique_ips"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "page_reads": {
+     "type": "integer"
+    },
+    "last_7_days": {
+     "type": "integer"
+    },
+    "unique_ips": {
+     "type": "integer"
+    },
+    "by_agent": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "page_reads"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "page_reads": {
+        "type": "integer"
+       }
+      }
+     }
+    },
+    "top_pages": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "path",
+       "reads"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "reads": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "people": {
+   "type": "object",
+   "required": [
+    "page_views",
+    "referrals",
+    "top_pages",
+    "visitors"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "visitors": {
+     "type": "integer"
+    },
+    "page_views": {
+     "type": "integer"
+    },
+    "referrals": {
+     "type": "object",
+     "required": [
+      "ai",
+      "other",
+      "search",
+      "social"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "ai": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "visitors"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "visitors": {
+          "type": "integer"
+         }
+        }
+       }
+      },
+      "search": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "visitors"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "visitors": {
+          "type": "integer"
+         }
+        }
+       }
+      },
+      "social": {
+       "type": "array",
+       "items": {
+        "type": "object",
+        "required": [
+         "name",
+         "visitors"
+        ],
+        "additionalProperties": false,
+        "properties": {
+         "name": {
+          "type": "string"
+         },
+         "visitors": {
+          "type": "integer"
+         }
+        }
+       }
+      },
+      "other": {
+       "type": "array"
+      }
+     }
+    },
+    "top_pages": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "path",
+       "reads"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "reads": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "mcp": {
+   "type": "object",
+   "required": [
+    "calls",
+    "known_clients",
+    "other",
+    "prober_names",
+    "probers",
+    "top_probers",
+    "unidentified",
+    "unidentified_names",
+    "unique_ips"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "calls": {
+     "type": "integer"
+    },
+    "unique_ips": {
+     "type": "integer"
+    },
+    "known_clients": {
+     "type": "object",
+     "required": [
+      "calls",
+      "unique_ips"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "calls": {
+       "type": "integer"
+      },
+      "unique_ips": {
+       "type": "integer"
+      }
+     }
+    },
+    "probers": {
+     "type": "object",
+     "required": [
+      "calls",
+      "unique_ips"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "calls": {
+       "type": "integer"
+      },
+      "unique_ips": {
+       "type": "integer"
+      }
+     }
+    },
+    "other": {
+     "type": "object",
+     "required": [
+      "calls",
+      "unique_ips"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "calls": {
+       "type": "integer"
+      },
+      "unique_ips": {
+       "type": "integer"
+      }
+     }
+    },
+    "unidentified": {
+     "type": "object",
+     "required": [
+      "calls",
+      "came_back_another_day",
+      "one_call_only",
+      "unique_ips"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "calls": {
+       "type": "integer"
+      },
+      "unique_ips": {
+       "type": "integer"
+      },
+      "one_call_only": {
+       "type": "integer"
+      },
+      "came_back_another_day": {
+       "type": "integer"
+      }
+     }
+    },
+    "prober_names": {
+     "type": "integer"
+    },
+    "top_probers": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "calls",
+       "name",
+       "unique_ips"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "calls": {
+        "type": "integer"
+       },
+       "unique_ips": {
+        "type": "integer"
+       }
+      }
+     }
+    },
+    "unidentified_names": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "calls",
+       "name"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "calls": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "checks": {
+   "type": "object",
+   "required": [
+    "impostors",
+    "most_names_from_one_address",
+    "online",
+    "ranges_snapshot",
+    "requests"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "most_names_from_one_address": {
+     "type": "integer"
+    },
+    "online": {
+     "type": "boolean"
+    },
+    "ranges_snapshot": {
+     "type": "string"
+    },
+    "requests": {
+     "type": "object",
+     "required": [
+      "spoofed",
+      "unknown",
+      "unlisted",
+      "unverifiable",
+      "verified"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "verified": {
+       "type": "integer"
+      },
+      "spoofed": {
+       "type": "integer"
+      },
+      "unlisted": {
+       "type": "integer"
+      },
+      "unknown": {
+       "type": "integer"
+      },
+      "unverifiable": {
+       "type": "integer"
+      }
+     }
+    },
+    "impostors": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "claimed",
+       "requests",
+       "unique_ips"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "claimed": {
+        "type": "string"
+       },
+       "requests": {
+        "type": "integer"
+       },
+       "unique_ips": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "sitemap": {
+   "type": [
+    "object",
+    "null"
+   ],
+   "required": [
+    "by_agent",
+    "source",
+    "unread_by_ai",
+    "unread_examples",
+    "urls"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "source": {
+     "type": "string"
+    },
+    "urls": {
+     "type": "integer"
+    },
+    "by_agent": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "category",
+       "covered",
+       "name",
+       "pct"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "category": {
+        "type": "string"
+       },
+       "covered": {
+        "type": "integer"
+       },
+       "pct": {
+        "type": "number"
+       }
+      }
+     }
+    },
+    "unread_by_ai": {
+     "type": "integer"
+    },
+    "unread_examples": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "formats": {
+   "type": "object",
+   "required": [
+    "asked_for_markdown",
+    "avg_tokens_html",
+    "avg_tokens_markdown",
+    "est_tokens_avoidable",
+    "est_tokens_html",
+    "est_tokens_markdown",
+    "html",
+    "llms_txt",
+    "manifest",
+    "markdown",
+    "markdown_share_pct",
+    "robots_txt"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "html": {
+     "type": "integer"
+    },
+    "markdown": {
+     "type": "integer"
+    },
+    "llms_txt": {
+     "type": "integer"
+    },
+    "manifest": {
+     "type": "integer"
+    },
+    "robots_txt": {
+     "type": "integer"
+    },
+    "asked_for_markdown": {
+     "type": "integer"
+    },
+    "markdown_share_pct": {
+     "type": "number"
+    },
+    "est_tokens_html": {
+     "type": "integer"
+    },
+    "est_tokens_markdown": {
+     "type": "integer"
+    },
+    "avg_tokens_html": {
+     "type": "integer"
+    },
+    "avg_tokens_markdown": {
+     "type": "integer"
+    },
+    "est_tokens_avoidable": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    }
+   }
+  },
+  "bandwidth": {
+   "type": "object",
+   "required": [
+    "bots",
+    "bots_pct",
+    "est_tokens_bots",
+    "people",
+    "total",
+    "unconfirmed"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "total": {
+     "type": "integer"
+    },
+    "people": {
+     "type": "integer"
+    },
+    "unconfirmed": {
+     "type": "integer"
+    },
+    "bots": {
+     "type": "integer"
+    },
+    "bots_pct": {
+     "type": "number"
+    },
+    "est_tokens_bots": {
+     "type": "integer"
+    }
+   }
+  },
+  "scanners": {
+   "type": "object",
+   "required": [
+    "requests",
+    "top_targets",
+    "unique_ips"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "unique_ips": {
+     "type": "integer"
+    },
+    "requests": {
+     "type": "integer"
+    },
+    "top_targets": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "path",
+       "requests"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "requests": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "timeline": {
+   "type": "object",
+   "required": [
+    "buckets",
+    "unit"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "unit": {
+     "type": "string"
+    },
+    "buckets": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "ai",
+       "everything_else",
+       "mcp_probers",
+       "people",
+       "start"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "start": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "people": {
+        "type": "integer"
+       },
+       "ai": {
+        "type": "integer"
+       },
+       "mcp_probers": {
+        "type": "integer"
+       },
+       "everything_else": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "headline": {
+   "type": "string"
+  },
+  "notes": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

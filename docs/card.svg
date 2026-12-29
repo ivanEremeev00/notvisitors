@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img">
+<title>109 addresses called your MCP server. 76 of them are bots. 30 did not say what they are, and 4 of those came back on another day.</title>
+<rect width="1200" height="630" fill="#faf8f3"/>
+<text x="72" y="82" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="22" fill="#1c1a17">notvisitors</text>
+<text x="1128" y="82" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#6b645a">demo.example · 9 days</text>
+<text x="72" y="168" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="-0.8" fill="#1c1a17">109 addresses called your MCP server. 76 of</text>
+<text x="72" y="230" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="-0.8" fill="#1c1a17">them are bots. 30 did not say what they are,</text>
+<text x="72" y="292" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="54" letter-spacing="-0.8" fill="#1c1a17">and 4 of those came back on another day.</text>
+<rect x="72.0" y="388" width="186.2" height="18" rx="3" fill="#571ef1"/>
+<rect x="261.2" y="388" width="170.6" height="18" rx="3" fill="#0f8a7a"/>
+<rect x="434.8" y="388" width="434.0" height="18" rx="3" fill="#c9701c"/>
+<rect x="871.8" y="388" width="256.2" height="18" rx="3" fill="#b5ada0"/>
+<circle cx="79" cy="436" r="7" fill="#571ef1"/><text x="96" y="443" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#1c1a17">People 359</text>
+<circle cx="251" cy="436" r="7" fill="#0f8a7a"/><text x="268" y="443" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#1c1a17">AI agents 329</text>
+<circle cx="457" cy="436" r="7" fill="#c9701c"/><text x="474" y="443" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#1c1a17">MCP probers 837</text>
+<circle cx="685" cy="436" r="7" fill="#b5ada0"/><text x="702" y="443" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#1c1a17">Everything else 494</text>
+<text x="1128" y="443" text-anchor="end" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#6b645a">2,019 requests</text>
+<path d="M72 478H1128" stroke="#e3ded3" stroke-width="1.5"/>
+<text x="72" y="540" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="50" fill="#1c1a17">76</text>
+<text x="72" y="576" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="#6b645a">addresses that only probe MCP</text>
+<text x="432" y="540" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="50" fill="#1c1a17">59</text>
+<text x="432" y="576" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="#6b645a">pages opened by AI assistants</text>
+<text x="792" y="540" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="50" fill="#1c1a17">100%</text>
+<text x="792" y="576" font-family="Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="#6b645a">of the sitemap read by ClaudeBot</text>
+</svg>

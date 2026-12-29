@@ -1,0 +1,64 @@
+{
+ "attack_paths": [
+  "(^|/)\\.(env|git|svn|hg|aws|ssh|docker|kube|vscode|idea|npmrc|htpasswd|htaccess|ds_store|bash_history)(\\b|/|$)",
+  "\\.\\./|%2e%2e|\\.\\.%2f|/etc/passwd|/proc/self",
+  "phpunit|eval-stdin|think(app|php)|invokefunction|allow_url_include|auto_prepend_file",
+  "/cgi-bin/|/boaform|/HNAP1|/GponForm|/goform/|/setup\\.cgi|/shell(\\?|$)|/luci/",
+  "/actuator(/|$)|/_ignition|/solr/admin|/manager/html|/owa/auth|/geoserver/web|/druid/index|/telescope/requests|/server-status$",
+  "/(wlwmanifest\\.xml|wp-config|credentials\\.json|secrets?\\.(json|ya?ml|env)|id_rsa|dump\\.sql|backup\\.(sql|zip|tar\\.gz)|config\\.(php\\.bak|inc\\.php)|phpinfo(\\.php)?$|info\\.php$)",
+  "\\$\\{jndi:|<script|union(\\s|\\+|%20)+select|/etc/shadow"
+ ],
+ "suspicious_when_missing": [
+  "wp-login\\.php|xmlrpc\\.php|/wp-admin",
+  "/(phpmyadmin|pma|myadmin|adminer|dbadmin|mysqladmin)\\b",
+  "\\.(php\\d?|aspx?|jsp|cgi|bak|old|sql|swp)$",
+  "/(administrator|admin/config|admin/login|user/login|login\\.action|console/login)\\b",
+  "/(config|settings|database|appsettings|docker-compose)\\.(json|ya?ml|ini|toml|js)$"
+ ],
+ "referrers": {
+  "ai": {
+   "ChatGPT": ["chatgpt.com", "chat.openai.com"],
+   "Perplexity": ["perplexity.ai"],
+   "Claude": ["claude.ai"],
+   "Gemini": ["gemini.google.com", "bard.google.com", "notebooklm.google.com"],
+   "Copilot": ["copilot.microsoft.com", "copilot.cloud.microsoft"],
+   "Mistral Le Chat": ["chat.mistral.ai"],
+   "DeepSeek": ["chat.deepseek.com"],
+   "Grok": ["grok.com"],
+   "Meta AI": ["meta.ai"],
+   "Kimi": ["kimi.com"],
+   "You.com": ["you.com"],
+   "Phind": ["phind.com"]
+  },
+  "search": {
+   "Google": ["google.", "com.google.android.googlequicksearchbox"],
+   "Bing": ["bing.com"],
+   "DuckDuckGo": ["duckduckgo.com"],
+   "Yandex": ["yandex.", "ya.ru"],
+   "Brave Search": ["search.brave.com"],
+   "Kagi": ["kagi.com"],
+   "Ecosia": ["ecosia.org"],
+   "Yahoo": ["search.yahoo.com"],
+   "Baidu": ["baidu.com"],
+   "Startpage": ["startpage.com"],
+   "Qwant": ["qwant.com"],
+   "Naver": ["search.naver.com"]
+  },
+  "social": {
+   "Hacker News": ["news.ycombinator.com"],
+   "Reddit": ["reddit.com", "com.reddit.frontpage"],
+   "X": ["x.com", "twitter.com", "t.co"],
+   "LinkedIn": ["linkedin.com", "lnkd.in"],
+   "Facebook": ["facebook.com", "l.facebook.com"],
+   "Instagram": ["instagram.com"],
+   "Telegram": ["t.me", "web.telegram.org", "org.telegram.messenger"],
+   "Discord": ["discord.com"],
+   "YouTube": ["youtube.com"],
+   "GitHub": ["github.com"],
+   "Lobsters": ["lobste.rs"],
+   "Habr": ["habr.com"],
+   "Bluesky": ["bsky.app", "go.bsky.app"],
+   "Product Hunt": ["producthunt.com"]
+  }
+ }
+}
